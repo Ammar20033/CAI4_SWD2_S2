@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="" method="post">
+        <label for="email">Email:</label>
+        <input type="email" id="email" aria-invalid="true" placeholder="Enter your email" required pattern="^[\w-\.]+@([\w-]+\.)+[\w-]{2,4}$">
+        <label for="phone">Phone:</label>
+        <input type="tel" id="phone"  placeholder="Enter your phone number" aria-describedby="number" required pattern="^[\+]?[0-9]{10,15}$">
+        <small id="number">enter your number</small>
+        <input type="date" id="date" placeholder="Enter your date of birth" required>
+        <textarea name="Ammar" id="Waleed"></textarea>
+        <fieldset>
+            <legend>Choose Programming Language</legend>
+            <input type="radio" id="html" name="language" value="HTML">
+            <label for="html">HTML</label>
+            <input type="radio" id="css" name="language" value="CSS">
+            <label for="css">CSS</label>
+            <input type="radio" id="javascript" name="language" value="JavaScript">
+            <label for="javascript">JavaScript</label>
+        </fieldset>
+        <input type="submit" value="Submit">
+    </form>
+</body>
+</html>
